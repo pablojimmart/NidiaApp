@@ -65,3 +65,6 @@ Para compilar: `npm run build`.
 
 ## Alcance
 Prototipo con datos ficticios. Fichas, registros y mensajes se guardan solo en el `localStorage` del navegador. Los mensajes no se envían a nadie y el apartado de IA contiene textos orientativos: no hay un modelo conectado ni se generan diagnósticos. Antes de usar datos reales de menores hay que añadir autenticación, permisos, backend, almacenamiento seguro y cumplir la normativa de protección de datos.
+
+## Publicación en GitHub Pages
+El workflow `.github/workflows/deploy.yml` compila la app y la publica cada vez que se sube un cambio a `main`. Para activarlo, ve a **Settings → Pages → Source** en el repositorio y elige **GitHub Actions**. La app queda en `https://pablojimmart.github.io/NidiaApp/`.
